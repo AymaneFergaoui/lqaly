@@ -1,6 +1,8 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { Facebook, Instagram, MapPin, Phone, Mail } from 'lucide-react';
+import { toast } from 'sonner';
+import { newsAPI } from '../../services/api';
 
 const TikTokIcon = ({ className }: { className?: string }) => (
   <svg viewBox="0 0 448 512" fill="currentColor" className={className}>
@@ -10,12 +12,21 @@ const TikTokIcon = ({ className }: { className?: string }) => (
 
 const Footer: React.FC = () => {
   const [email, setEmail] = useState('');
+  const [submitting, setSubmitting] = useState(false);
 
-  const handleNewsletterSubmit = (e: React.FormEvent) => {
+  const handleNewsletterSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    console.log('Newsletter signup:', email);
-    // TODO: Submit to backend
-    setEmail('');
+    if (!email.trim() || submitting) return;
+    try {
+      setSubmitting(true);
+      await newsAPI.subscribe(email.trim());
+      toast.success('Merci ! Vous êtes inscrit à la newsletter Lqaly.');
+      setEmail('');
+    } catch {
+      toast.error('Impossible de finaliser votre inscription pour le moment. Veuillez réessayer.');
+    } finally {
+      setSubmitting(false);
+    }
   };
 
   return (
@@ -66,6 +77,11 @@ const Footer: React.FC = () => {
               <li>
                 <Link to="/properties" className="font-manrope font-extralight text-[#9ca3af] text-sm hover:text-white hover:pl-2 transition-all inline-block">
                   Parcourir les Propriétés
+                </Link>
+              </li>
+              <li>
+                <Link to="/outils" className="font-manrope font-extralight text-[#9ca3af] text-sm hover:text-white hover:pl-2 transition-all inline-block">
+                  Simulateurs (Notaire, Crédit, TPI)
                 </Link>
               </li>
 
@@ -137,9 +153,10 @@ const Footer: React.FC = () => {
               />
               <button
                 type="submit"
-                className="w-full bg-[#FC0903] hover:bg-[#C05621] text-white font-manrope font-bold text-sm px-4 py-3 rounded-lg transition-all shadow-lg hover:shadow-xl"
+                disabled={submitting}
+                className="w-full bg-[#FC0903] hover:bg-[#C05621] disabled:opacity-60 text-white font-manrope font-bold text-sm px-4 py-3 rounded-lg transition-all shadow-lg hover:shadow-xl"
               >
-                S'abonner
+                {submitting ? 'Inscription...' : "S'abonner"}
               </button>
             </form>
             <p className="font-manrope font-extralight text-[#6b7280] text-xs mt-3">

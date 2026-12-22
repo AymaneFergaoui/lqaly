@@ -80,7 +80,7 @@ const HeroSection: React.FC = () => {
               <motion.div variants={itemVariants} className="inline-flex items-center gap-3 bg-[rgba(212,117,91,0.1)] border border-[rgba(212,117,91,0.2)] rounded-full px-4 py-2 mb-10">
                 <div className="w-2 h-2 bg-[#FC0903] rounded-full" />
                 <span className="font-manrope font-bold text-xs text-[#FC0903] uppercase tracking-wider">
-                  Immobilier de Luxe
+                  Immobilier au Maroc
                 </span>
               </motion.div>
 
@@ -93,8 +93,8 @@ const HeroSection: React.FC = () => {
 
               {/* Description */}
               <motion.p data-speakable variants={itemVariants} className="font-manrope font-light text-xl leading-7 text-[#4b5563] mb-12 max-w-[676px]">
-                Trouvez des appartements, villas et propriétés à Casablanca, Rabat, Marrakech et Tanger.
-                Lqaly utilise une recherche avancée et une analyse de marché en direct pour vous trouver la bonne propriété.
+                Annonces d’appartements et villas à Casablanca, Rabat, Marrakech, Agadir et Tanger, accompagnées de
+                nos simulateurs gratuits (frais de notaire, crédit, TPI) et de nos guides de quartiers.
               </motion.p>
 
               {/* CTA Buttons */}
@@ -102,6 +102,9 @@ const HeroSection: React.FC = () => {
                 <Link to="/properties" className="bg-[#FC0903] text-white font-manrope font-bold text-lg px-8 py-4 rounded-xl shadow-[0px_10px_15px_-3px_rgba(212,117,91,0.25),0px_4px_6px_-4px_rgba(212,117,91,0.25)] hover:bg-[#B86851] transition-all hover:shadow-xl inline-flex items-center">
                   Explorer les Propriétés
                   <span className="font-material-icons text-sm ml-2" aria-hidden="true">arrow_forward</span>
+                </Link>
+                <Link to="/outils" className="bg-white text-[#111827] border border-[#E6D5C3] font-manrope font-bold text-lg px-7 py-4 rounded-xl hover:border-[#FC0903] hover:text-[#FC0903] transition-all inline-flex items-center">
+                  Simulateurs Gratuits
                 </Link>
               </motion.div>
 
@@ -111,12 +114,9 @@ const HeroSection: React.FC = () => {
                   <img src={propertyImages[0]} alt="" className="w-10 h-10 rounded-full border-2 border-[#f8f6f6] object-cover" />
                   <img src={propertyImages[1]} alt="" className="w-10 h-10 rounded-full border-2 border-[#f8f6f6] object-cover" />
                   <img src={propertyImages[2]} alt="" className="w-10 h-10 rounded-full border-2 border-[#f8f6f6] object-cover" />
-                  <div className="w-10 h-10 bg-[#111827] rounded-full border-2 border-[#f8f6f6] flex items-center justify-center">
-                    <span className="font-manrope font-bold text-xs text-white">+2k</span>
-                  </div>
                 </div>
                 <span className="font-manrope text-sm text-[#6b7280]">
-                  Rejoignez plus de 2 000 propriétaires heureux
+                  Annonces vérifiées, guides locaux et outils gratuits pour acheter ou louer au Maroc
                 </span>
               </motion.div>
             </motion.div>

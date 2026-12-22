@@ -1,16 +1,16 @@
 import { useEffect } from 'react';
 
 const SITE_URL = 'https://www.lqaly.com';
-const DEFAULT_TITLE = 'Lqaly - AI-Powered Luxury Real Estate | Find Your Dream Home';
-const DEFAULT_DESCRIPTION = 'Find your perfect property with AI-powered insights, market analysis, and personalized recommendations across India.';
-const DEFAULT_IMAGE = `${SITE_URL}/og-image.png`;
+const DEFAULT_TITLE = 'Lqaly - Immobilier au Maroc | Appartements, Villas et Guides Locaux';
+const DEFAULT_DESCRIPTION = 'Découvrez des appartements, villas et maisons à vendre ou à louer au Maroc ainsi que nos guides immobiliers locaux sur Lqaly.';
+const DEFAULT_IMAGE = `${SITE_URL}/Logo_new.png`;
 
 interface SEOProps {
   title?: string;
   description?: string;
-  /** Absolute URL to the OG/Twitter card image. Defaults to /og-image.png */
+  /** Absolute URL to the OG/Twitter card image. Defaults to /Logo_new.png */
   image?: string;
-  /** Canonical URL. Defaults to current window.location.href */
+  /** Canonical URL. Defaults to https://www.lqaly.com + current pathname */
   url?: string;
   type?: 'website' | 'article';
 }
@@ -45,41 +45,37 @@ function setCanonical(url: string) {
 
 export function useSEO({ title, description, image, url, type = 'website' }: SEOProps) {
   useEffect(() => {
-    const fullTitle = title ? `${title} | Lqaly` : DEFAULT_TITLE;
+    const fullTitle = title
+      ? (title.includes('Lqaly') ? title : `${title} | Lqaly`)
+      : DEFAULT_TITLE;
     const desc = description || DEFAULT_DESCRIPTION;
     const ogImage = image || DEFAULT_IMAGE;
-    const canonical = url || window.location.href;
+    const canonical = url || `${SITE_URL}${window.location.pathname === '/' ? '' : window.location.pathname}`;
 
-    // <title>
     document.title = fullTitle;
-
-    // <meta name="description">
     setMeta('meta[name="description"]', 'name', 'description', desc);
 
-    // Open Graph
     setOG('og:title', fullTitle);
     setOG('og:description', desc);
     setOG('og:image', ogImage);
     setOG('og:url', canonical);
     setOG('og:type', type);
 
-    // Twitter Card
     setTwitter('twitter:title', fullTitle);
     setTwitter('twitter:description', desc);
     setTwitter('twitter:image', ogImage);
 
-    // Canonical URL
     setCanonical(canonical);
 
     return () => {
       document.title = DEFAULT_TITLE;
       setMeta('meta[name="description"]', 'name', 'description', DEFAULT_DESCRIPTION);
-      setOG('og:title', 'Lqaly - AI-Powered Luxury Real Estate');
+      setOG('og:title', DEFAULT_TITLE);
       setOG('og:description', DEFAULT_DESCRIPTION);
       setOG('og:image', DEFAULT_IMAGE);
       setOG('og:url', SITE_URL);
       setOG('og:type', 'website');
-      setTwitter('twitter:title', 'Lqaly - AI-Powered Luxury Real Estate');
+      setTwitter('twitter:title', DEFAULT_TITLE);
       setTwitter('twitter:description', DEFAULT_DESCRIPTION);
       setTwitter('twitter:image', DEFAULT_IMAGE);
       setCanonical(SITE_URL);

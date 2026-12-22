@@ -1,4 +1,5 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
 import heritageImage from '../../images/Heritage section.jpg';
 
@@ -72,16 +73,16 @@ const AboutHeritageSection: React.FC = () => {
             </blockquote>
 
             {/* Link */}
-            <a 
-              href="#team" 
+            <Link
+              to="/contact"
               className="inline-flex items-center gap-2 border-b border-[#221410] pb-1 group hover:border-[#FC0903] transition-[border-color]"
             >
               <span className="font-space-mono text-sm text-[#221410] group-hover:text-[#FC0903] transition-[color]">
-                Rencontrez les Architectes
+                Contacter Notre Équipe
               </span>
 
               <ArrowRight className="w-4 h-4 text-[#221410] group-hover:text-[#FC0903] transition-[color]" />
-            </a>
+            </Link>
           </div>
         </div>
       </div>

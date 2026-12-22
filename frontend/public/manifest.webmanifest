@@ -1,23 +1,23 @@
 {
-  "name": "Lqaly - AI-Powered Real Estate",
+  "name": "Lqaly - Immobilier au Maroc",
   "short_name": "Lqaly",
-  "description": "AI-powered luxury real estate platform connecting you with your dream home",
+  "description": "Plateforme immobilière au Maroc : appartements, villas, maisons et guides locaux.",
   "dir": "auto",
-  "lang": "en-US",
+  "lang": "fr-MA",
   "display": "standalone",
   "orientation": "any",
   "start_url": "/",
   "background_color": "#FAF8F4",
-  "theme_color": "#D4755B",
+  "theme_color": "#FC0903",
   "icons": [
     {
-      "src": "/android-chrome-192x192.png",
-      "sizes": "192x192",
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "/android-chrome-512x512.png",
+      "src": "/Logo_new.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"

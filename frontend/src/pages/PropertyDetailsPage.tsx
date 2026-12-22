@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { useParams, Link } from 'react-router-dom';
 import Navbar from '../components/common/Navbar';
-import SimpleFooter from '../components/common/SimpleFooter';
+import Footer from '../components/common/Footer';
 import LoadingState from '../components/common/LoadingState';
 import PropertyBreadcrumb from '../components/property-details/PropertyBreadcrumb';
 import PropertyHeroImage from '../components/property-details/PropertyHeroImage';
@@ -86,7 +86,7 @@ const PropertyDetailsPage: React.FC = () => {
       <div className="bg-white min-h-screen">
         <Navbar />
         <LoadingState message="Chargement des détails de la propriété..." />
-        <SimpleFooter />
+        <Footer />
       </div>
     );
   }
@@ -107,19 +107,16 @@ const PropertyDetailsPage: React.FC = () => {
             </Link>
           </div>
         </div>
-        <SimpleFooter />
+        <Footer />
       </div>
     );
   }
 
-  // Extract city from location string (e.g. "Satellite, Ahmedabad, Gujarat" → "Ahmedabad")
-  // Indian addresses typically end with state, so use second-to-last part as city
-  const cityParts = property.location.split(',').map(s => s.trim());
-  const city = cityParts.length >= 3
-    ? cityParts[cityParts.length - 2]       // "Area, City, State" → City
-    : cityParts.length === 2
-      ? cityParts[0]                         // "City, State" → City
-      : cityParts[0];                        // "City" → City
+  // Extract city from location string (e.g. "Racine, Casablanca" → "Casablanca")
+  const cityParts = property.location.split(',').map(s => s.trim()).filter(Boolean);
+  const city = cityParts.length >= 2
+    ? cityParts[cityParts.length - 1]
+    : cityParts[0] || 'Maroc';
 
   // Parse amenities — handle legacy data where amenities may be a JSON string
   const parseAmenities = (amenities: string[]): string[] => {
@@ -222,8 +219,8 @@ const PropertyDetailsPage: React.FC = () => {
         </div>
       </div>
 
-      {/* Simple Footer */}
-      <SimpleFooter />
+      {/* Footer */}
+      <Footer />
     </div>
   );
 };

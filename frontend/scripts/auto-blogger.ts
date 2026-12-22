@@ -20,7 +20,7 @@ dotenv.config({ path: '../.env.local' });
 // Configuration mapping
 const config = {
   claudeBaseUrl: process.env.CLAUDE_BASE_URL || 'https://ai.atozservices.lu/litellm',
-  claudeApiKey: process.env.CLAUDE_API_KEY || 'sk-WhYR7E_rYqS8v-x4oR1cUw',
+  claudeApiKey: process.env.CLAUDE_API_KEY || '',
   githubToken: process.env.GITHUB_TOKEN,
   githubOwner: process.env.GITHUB_OWNER,
   githubRepo: process.env.GITHUB_REPO,
@@ -32,7 +32,7 @@ const config = {
   rssDataSheet: 'RSS Data',
   wpDataSheet: 'Lqaly Data',
   rssFeedUrls: (process.env.RSS_FEED_LQALY || '').split(',').map(u => u.trim()).filter(Boolean),
-  unsplashAccessKey: process.env.UNSPLASH_ACCESS_KEY || 'CmdAwIJueFh0v7KIl0jcF9qdoGwfvhPiMzi4aQ1Hz5I',
+  unsplashAccessKey: process.env.UNSPLASH_ACCESS_KEY || '',
 };
 
 // Validate configuration
@@ -307,7 +307,7 @@ Tu DOIS retourner un objet JSON avec les champs suivants (les clés doivent rest
 - "primaryKeyword": Le mot-clé principal STRICTEMENT EN FRANÇAIS (ex: "location riad azzouzia marrakech", et SURTOUT PAS "riads for rent").
 - "secondaryKeywords": 3 à 5 mots-clés secondaires LSI séparés par des virgules, STRICTEMENT EN FRANÇAIS.
 - "permalinkSlug": Un slug d'URL en minuscules kebab-case STRICTEMENT EN FRANÇAIS basé sur le mot-clé principal français, sans accents (ex: "location-riad-azzouzia-marrakech", et SURTOUT PAS "riads-for-rent...").
-- "internalLinks": Liste de 3 URLs internes suggérées relatives au sujet (ex: "https://lqaly.com/villas, https://lqaly.com/marrakech, https://lqaly.com/contact").
+- "internalLinks": Choisis UNIQUEMENT parmi les URLs réelles suivantes de Lqaly (n'invente JAMAIS d'URL) : "https://www.lqaly.com/properties, https://www.lqaly.com/blog, https://www.lqaly.com/contact, https://www.lqaly.com/about".
 - "externalLinks": Liste de 3 URLs externes d'autorité relatives au sujet (portails institutionnels ou économiques).
 - "keywordStrategy": Recommandations d'intégration des mots-clés et variantes sémantiques en français.
 - "contentGaps": Analyse des lacunes du contenu source que notre article doit combler en français.

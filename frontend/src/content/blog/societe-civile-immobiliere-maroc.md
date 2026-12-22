@@ -21,7 +21,7 @@ La SCI est une structure juridique régie par le **Dahir des Obligations et Cont
 
 Contrairement à une indivision — souvent source de blocages et de conflits —, la SCI dispose d'une personnalité morale propre. Elle est dotée d'un **gérant désigné**, de statuts rédigés et d'une organisation claire, ce qui facilite considérablement la prise de décision collective.
 
-Pour mieux comprendre les dynamiques de l'[investissement immobilier au Maroc](https://lqaly.com/investissement-immobilier), il est essentiel de situer la SCI dans son contexte réglementaire et fiscal.
+Pour mieux comprendre les dynamiques du marché, parcourez nos [guides immobiliers au Maroc](https://www.lqaly.com/blog) afin de situer la SCI dans son contexte réglementaire et fiscal.
 
 ---
 
@@ -75,7 +75,7 @@ Les **documents requis** comprennent : copies des CIN ou passeports des associé
 | Coût de fonctionnement | Modéré | Élevé | Faible |
 | Risques de blocage | Faibles | Faibles | Élevés |
 
-L'indivision, bien que moins coûteuse à constituer, expose les co-propriétaires à des **blocages décisionnels** fréquents, notamment lors de désaccords sur la vente ou la rénovation du bien. La SCI offre un cadre bien plus solide pour [gérer un bien immobilier au Maroc](https://lqaly.com/conseils-immobilier) à plusieurs.
+L'indivision, bien que moins coûteuse à constituer, expose les co-propriétaires à des **blocages décisionnels** fréquents, notamment lors de désaccords sur la vente ou la rénovation du bien. La SCI offre un cadre bien plus solide pour structurer un projet à plusieurs — n'hésitez pas à [contacter notre équipe](https://www.lqaly.com/contact) pour échanger sur votre recherche immobilière.
 
 ---
 
@@ -111,7 +111,7 @@ La **SCI familiale** constitue l'un des cas d'usage les plus répandus au Maroc.
 
 Dans le contexte du droit marocain, où les règles successorales islamiques (la *fara'id*) peuvent complexifier le partage d'un bien entre héritiers, la SCI offre une alternative structurée et prévisible. Elle permet notamment de **contourner les situations d'indivision forcée** tout en respectant les équilibres familiaux.
 
-Consultez les [annonces d'appartements disponibles à la vente](https://lqaly.com/vente-appartements) sur Lqaly pour identifier des biens adaptés à un projet de SCI familiale.
+Consultez les [annonces immobilières disponibles](https://www.lqaly.com/properties) sur Lqaly pour identifier des biens adaptés à un projet de SCI familiale.
 
 ---
 

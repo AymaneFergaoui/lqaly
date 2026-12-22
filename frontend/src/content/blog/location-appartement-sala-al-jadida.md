@@ -23,11 +23,11 @@ Avant de signer un contrat, il est indispensable de maîtriser les données du m
 
 Sala Al Jadida, anciennement connue sous le nom de Hay Riad extension ou Sala El Jadida, est une commune intégrée à la préfecture de Salé. Conçue dans le cadre de la politique nationale d'urbanisme planifié, elle bénéficie d'une voirie structurée, de nombreux espaces verts et d'une densité d'équipements publics supérieure à celle des quartiers périphériques traditionnels.
 
-Les familles y trouvent des **écoles publiques et privées**, des centres de santé, des commerces de proximité et un accès direct aux axes routiers majeurs reliant Rabat et Salé. La ligne de tramway Rabat-Salé, prolongée vers certains secteurs de l'agglomération, renforce encore cette accessibilité. Pour consulter les annonces disponibles, rendez-vous directement sur [Lqaly – Location à Sala Al Jadida](https://lqaly.com/location/sala-al-jadida).
+Les familles y trouvent des **écoles publiques et privées**, des centres de santé, des commerces de proximité et un accès direct aux axes routiers majeurs reliant Rabat et Salé. La ligne de tramway Rabat-Salé, prolongée vers certains secteurs de l'agglomération, renforce encore cette accessibilité. Pour consulter les annonces disponibles, rendez-vous directement sur la [page des propriétés Lqaly](https://www.lqaly.com/properties).
 
 ### Une comparaison favorable avec Rabat et Salé
 
-Louer à Sala Al Jadida coûte en moyenne **20 à 35 % moins cher** qu'un bien équivalent à Rabat-Agdal ou Hassan, et sensiblement moins qu'à Salé centre pour une surface comparable. Cette différence de prix s'explique par le parc immobilier récent, majoritairement constitué de programmes collectifs standardisés, sans la rareté foncière qui pèse sur les arrondissements centraux. Découvrez aussi les opportunités dans les [appartements à louer près de Rabat-Salé](https://lqaly.com/appartements/rabat-sale) pour affiner votre comparaison.
+Louer à Sala Al Jadida coûte en moyenne **20 à 35 % moins cher** qu'un bien équivalent à Rabat-Agdal ou Hassan, et sensiblement moins qu'à Salé centre pour une surface comparable. Cette différence de prix s'explique par le parc immobilier récent, majoritairement constitué de programmes collectifs standardisés, sans la rareté foncière qui pèse sur les arrondissements centraux. Découvrez aussi l'ensemble des [propriétés disponibles sur Lqaly](https://www.lqaly.com/properties) pour affiner votre comparaison.
 
 ---
 
@@ -73,7 +73,7 @@ La location immobilière au Maroc est régie par la **loi 67-12**, entrée en vi
   <li><strong>Préavis</strong> : le locataire doit notifier son départ par lettre recommandée avec accusé de réception, généralement un mois à l'avance.</li>
 </ol>
 
-Pour une présentation complète de vos droits et obligations, consultez notre guide sur les [conseils de location au Maroc](https://lqaly.com/conseils-location-maroc).
+Pour une présentation complète de vos droits et obligations, parcourez nos [guides pratiques sur l'immobilier au Maroc](https://www.lqaly.com/blog).
 
 ### Éviter les arnaques courantes
 

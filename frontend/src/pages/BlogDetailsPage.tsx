@@ -13,8 +13,11 @@ const BlogDetailsPage: React.FC = () => {
   const post = getPostBySlug(slug || '');
 
   useSEO({
-    title: post ? `${post.meta.title} — Lqaly Blog` : 'Article introuvable — Lqaly',
+    title: post ? post.meta.title : 'Article introuvable',
     description: post?.meta.description || 'Article non trouvé',
+    image: post?.meta.coverImage ? `https://www.lqaly.com${post.meta.coverImage}` : undefined,
+    url: post ? `https://www.lqaly.com/blog/${post.meta.slug}` : undefined,
+    type: 'article',
   });
 
   if (!post) {

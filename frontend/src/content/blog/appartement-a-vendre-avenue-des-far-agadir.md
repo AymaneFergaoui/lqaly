@@ -19,7 +19,7 @@ L'avenue des FAR traverse le cœur de la station balnéaire d'Agadir, reliant la
 
 Le quartier affiche un profil résolument **résidentiel de standing**, avec des immeubles modernes disposant de prestations soignées : parkings en sous-sol, gardiennage, espaces verts et, pour les étages supérieurs, des **vues mer** imprenables sur la baie d'Agadir.
 
-Consulter les [annonces d'appartements à vendre à Agadir](https://lqaly.com/appartements-a-vendre/agadir) permet de mesurer concrètement la diversité et la dynamique de l'offre dans ce secteur.
+Consulter les [annonces immobilières sur Lqaly](https://www.lqaly.com/properties) permet de mesurer concrètement la diversité et la dynamique de l'offre.
 
 ## Prix au m² avenue des FAR : ce que les données indiquent
 
@@ -34,7 +34,7 @@ Voici une fourchette indicative selon le type de bien :
   <li><strong>Appartement neuf en résidence fermée</strong> : jusqu'à 18 000 DH/m² pour les finitions haut de gamme</li>
 </ul>
 
-Ces niveaux de prix ont progressé d'environ **15 à 20 % en cinq ans**, portés par la demande soutenue des acquéreurs marocains résidant à l'étranger (MRE) et des investisseurs nationaux. Pour comparer avec d'autres segments du marché, l'[annuaire immobilier d'Agadir](https://lqaly.com/immobilier/agadir) offre un panorama utile.
+Ces niveaux de prix ont progressé d'environ **15 à 20 % en cinq ans**, portés par la demande soutenue des acquéreurs marocains résidant à l'étranger (MRE) et des investisseurs nationaux. Pour comparer avec d'autres segments du marché, notre [guide sur le quartier Al Qods à Agadir](https://www.lqaly.com/blog/appartement-a-vendre-al-qods-agadir) offre un panorama complémentaire utile.
 
 ### Comparatif avec d'autres quartiers d'Agadir
 
@@ -67,7 +67,7 @@ L'avenue des FAR affiche un **rendement locatif brut** estimé entre **5 % et 7 
 
 Un F2 acheté autour de 900 000 DH peut se louer entre 5 500 et 7 000 DH par mois à l'année, ou générer des revenus saisonniers nettement supérieurs entre mai et octobre. Ce potentiel fait de ce secteur l'un des plus intéressants pour **investir dans l'immobilier à Agadir**.
 
-Pour approfondir les stratégies d'investissement dans la ville, consultez notre dossier dédié sur [l'investissement immobilier à Agadir](https://lqaly.com/blog/investir-immobilier-agadir).
+Pour approfondir les stratégies d'investissement, consultez notre [blog immobilier Lqaly](https://www.lqaly.com/blog) et notre dossier sur la [SCI au Maroc](https://www.lqaly.com/blog/societe-civile-immobiliere-maroc).
 
 ## Financement : comment concrétiser votre achat ?
 

@@ -4,7 +4,7 @@ import { useLocation } from 'react-router-dom';
 const SITE_URL = 'https://www.lqaly.com';
 
 interface StructuredDataProps {
-  type: 'website' | 'organization' | 'property' | 'aiHub' | 'localBusiness' | 'breadcrumb' | 'faqPage' | 'howTo' | 'speakable';
+  type: 'website' | 'organization' | 'property' | 'localBusiness' | 'breadcrumb' | 'faqPage' | 'howTo' | 'speakable';
   data?: {
     // property listing
     title?: string;
@@ -30,7 +30,13 @@ interface StructuredDataProps {
   };
 }
 
-const AREA_SERVED = ['Ahmedabad', 'Mumbai', 'Delhi', 'Bangalore', 'Pune', 'Hyderabad', 'Chennai'];
+const AREA_SERVED = ['Casablanca', 'Rabat', 'Marrakech', 'Agadir', 'Tanger', 'Bouskoura', 'Oujda', 'Salé'];
+
+const SOCIAL_PROFILES = [
+  'https://www.facebook.com/profile.php?id=61572350921063',
+  'https://www.instagram.com/lqalyimmobilier/',
+  'https://www.tiktok.com/@lqalyimmobilier',
+];
 
 const StructuredData: React.FC<StructuredDataProps> = ({ type, data }) => {
   const location = useLocation();
@@ -43,7 +49,8 @@ const StructuredData: React.FC<StructuredDataProps> = ({ type, data }) => {
       '@id': `${SITE_URL}/#website`,
       name: 'Lqaly',
       url: SITE_URL,
-      description: 'AI-powered luxury real estate platform for finding your perfect property in India.',
+      inLanguage: 'fr-MA',
+      description: 'Plateforme immobilière au Maroc pour trouver des appartements, villas, riads et guides pratiques du marché local.',
       potentialAction: {
         '@type': 'SearchAction',
         target: `${SITE_URL}/properties?q={search_term_string}`,
@@ -57,75 +64,67 @@ const StructuredData: React.FC<StructuredDataProps> = ({ type, data }) => {
       '@id': `${SITE_URL}/#organization`,
       name: 'Lqaly',
       url: SITE_URL,
-      logo: `${SITE_URL}/logo.png`,
+      logo: `${SITE_URL}/Logo_new.png`,
       areaServed: AREA_SERVED,
-      sameAs: [
-        'https://github.com/AAYUSH412/Real-Estate-Website',
-        'https://linkedin.com/in/AAYUSH412',
-      ],
+      sameAs: SOCIAL_PROFILES,
       contactPoint: {
         '@type': 'ContactPoint',
+        telephone: '+212-699-945264',
+        email: 'contact@lqaly.com',
         contactType: 'customer service',
-        availableLanguage: ['English', 'Hindi'],
+        availableLanguage: ['French', 'Arabic'],
       },
     },
 
     localBusiness: {
       '@context': 'https://schema.org',
-      '@type': 'LocalBusiness',
+      '@type': 'RealEstateAgent',
       '@id': `${SITE_URL}/#localbusiness`,
       name: 'Lqaly',
-      description: 'AI-powered real estate platform for finding luxury properties in India.',
+      description: 'Plateforme immobilière basée à Casablanca proposant des annonces de biens à vendre et à louer ainsi que des guides de quartiers au Maroc.',
       url: SITE_URL,
-      logo: `${SITE_URL}/logo.png`,
-      image: `${SITE_URL}/og-image.png`,
+      logo: `${SITE_URL}/Logo_new.png`,
+      image: `${SITE_URL}/Logo_new.png`,
+      telephone: '+212-699-945264',
+      email: 'contact@lqaly.com',
       areaServed: AREA_SERVED.map((city) => ({ '@type': 'City', name: city })),
-      priceRange: '$$$',
       address: {
         '@type': 'PostalAddress',
-        addressCountry: 'IN',
+        streetAddress: 'GCW3+R35',
+        addressLocality: 'Casablanca',
+        postalCode: '20000',
+        addressCountry: 'MA',
       },
-      sameAs: [
-        'https://github.com/AAYUSH412/Real-Estate-Website',
-        'https://linkedin.com/in/AAYUSH412',
-      ],
+      sameAs: SOCIAL_PROFILES,
     },
 
     property: {
       '@context': 'https://schema.org',
       '@type': 'RealEstateListing',
-      name: data?.title || 'Property Listing',
-      description: data?.description || 'Property details',
+      name: data?.title || 'Annonce Immobilière',
+      description: data?.description || 'Détails de la propriété sur Lqaly',
       url: currentUrl,
       datePosted: data?.createdAt || new Date().toISOString(),
-      image: data?.image || `${SITE_URL}/og-image.png`,
+      image: data?.image || `${SITE_URL}/Logo_new.png`,
       address: {
         '@type': 'PostalAddress',
-        addressLocality: data?.location || 'City',
-        addressRegion: data?.region || 'Region',
-        addressCountry: 'IN',
+        addressLocality: data?.location || 'Casablanca',
+        addressRegion: data?.region || 'Maroc',
+        addressCountry: 'MA',
       },
-      ...(data?.price && { price: `${data.price} MAD`, priceCurrency: 'MAD' }),
+      ...(data?.price && {
+        offers: {
+          '@type': 'Offer',
+          price: data.price,
+          priceCurrency: 'MAD',
+          availability: 'https://schema.org/InStock',
+        },
+      }),
       ...(data?.sqft && {
-        floorSize: { '@type': 'QuantitativeValue', unitText: 'SQFT', value: data.sqft },
+        floorSize: { '@type': 'QuantitativeValue', unitCode: 'MTK', value: data.sqft },
       }),
       ...(data?.beds && { numberOfRooms: data.beds }),
       ...(data?.baths && { numberOfBathroomsTotal: data.baths }),
-    },
-
-    aiHub: {
-      '@context': 'https://schema.org',
-      '@type': 'WebApplication',
-      name: 'AI Property Hub - Lqaly',
-      applicationCategory: 'RealEstateApplication',
-      description: 'AI-powered real estate analytics, property search, and investment insights.',
-      url: `${SITE_URL}/ai-hub`,
-      offers: {
-        '@type': 'Offer',
-        price: '0',
-        priceCurrency: 'INR',
-        availability: 'https://schema.org/InStock',
-      },
     },
 
     breadcrumb: {
@@ -162,8 +161,8 @@ const StructuredData: React.FC<StructuredDataProps> = ({ type, data }) => {
     howTo: {
       '@context': 'https://schema.org',
       '@type': 'HowTo',
-      name: data?.howToName || 'How to Buy Property with Lqaly',
-      description: data?.howToDescription || 'AI-assisted steps to find and buy your perfect home in India.',
+      name: data?.howToName || 'Comment acheter une propriété avec Lqaly',
+      description: data?.howToDescription || 'Étapes pour trouver et acheter votre bien immobilier au Maroc.',
       step: (data?.steps || []).map((step) => ({
         '@type': 'HowToStep',
         name: step.name,

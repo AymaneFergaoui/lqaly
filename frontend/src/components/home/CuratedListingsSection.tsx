@@ -114,7 +114,7 @@ const CuratedListingsSection: React.FC = () => {
           {/* Large Featured Property (Slot 1) */}
           {p1 && (
             <div className="col-span-12 md:col-span-8 rounded-2xl overflow-hidden shadow-[0px_20px_25px_-5px_rgba(0,0,0,0.1)] relative group">
-              <Link to={`/properties/${p1._id}`} className="block relative h-[500px]">
+              <Link to={`/property/${p1._id}`} className="block relative h-[500px]">
                 <img 
                   src={p1.image?.[0] || fallbackImages[0]} 
                   alt={p1.title} 
@@ -150,7 +150,7 @@ const CuratedListingsSection: React.FC = () => {
           {/* Small Property Card (Slot 2) */}
           {p2 && (
             <div className="col-span-12 md:col-span-4 rounded-2xl overflow-hidden shadow-[0px_20px_25px_-5px_rgba(0,0,0,0.1)] relative group">
-              <Link to={`/properties/${p2._id}`} className="block relative h-[500px]">
+              <Link to={`/property/${p2._id}`} className="block relative h-[500px]">
                 <img 
                   src={p2.image?.[0] || fallbackImages[1]} 
                   alt={p2.title} 
@@ -170,7 +170,7 @@ const CuratedListingsSection: React.FC = () => {
           {/* Desert Oasis (Slot 3) */}
           {p3 && (
             <div className="col-span-12 md:col-span-4 rounded-2xl overflow-hidden shadow-[0px_20px_25px_-5px_rgba(0,0,0,0.1)] aspect-square group">
-              <Link to={`/properties/${p3._id}`} className="block relative h-full">
+              <Link to={`/property/${p3._id}`} className="block relative h-full">
                 <img 
                   src={p3.image?.[0] || fallbackImages[2]} 
                   alt={p3.title} 
@@ -190,7 +190,7 @@ const CuratedListingsSection: React.FC = () => {
           {/* Coastal Retreat (Slot 4) */}
           {p4 && (
             <div className="col-span-12 md:col-span-8 rounded-2xl overflow-hidden shadow-[0px_20px_25px_-5px_rgba(0,0,0,0.1)] relative group">
-              <Link to={`/properties/${p4._id}`} className="block relative h-[800px]">
+              <Link to={`/property/${p4._id}`} className="block relative h-[800px]">
                 <img 
                   src={p4.image?.[0] || fallbackImages[3]} 
                   alt={p4.title} 

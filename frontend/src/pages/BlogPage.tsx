@@ -8,8 +8,9 @@ import { Clock, Calendar, ChevronRight } from 'lucide-react';
 
 const BlogPage: React.FC = () => {
   useSEO({
-    title: 'Blog — Lqaly',
-    description: 'Actualités, astuces immobilières et tendances du marché sur Lqaly.',
+    title: 'Blog & Guides Immobiliers au Maroc',
+    description: 'Actualités, guides de quartiers, prix au m² et conseils pratiques pour acheter, louer ou investir dans l\'immobilier au Maroc.',
+    url: 'https://www.lqaly.com/blog',
   });
 
   const posts = getAllPosts();

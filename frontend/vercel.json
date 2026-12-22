@@ -55,10 +55,15 @@
     { "source": "/home", "destination": "/", "permanent": true },
     { "source": "/properties-listing", "destination": "/properties", "permanent": true },
     { "source": "/login", "destination": "/signin", "permanent": true },
-    { "source": "/ai-property-hub", "destination": "/ai-hub", "permanent": true },
-    { "source": "/ai-agent", "destination": "/ai-hub", "permanent": true },
+    { "source": "/ai-property-hub", "destination": "/properties", "permanent": true },
+    { "source": "/ai-agent", "destination": "/properties", "permanent": true },
+    { "source": "/ai-hub", "destination": "/properties", "permanent": true },
     { "source": "/contact-us", "destination": "/contact", "permanent": true },
     { "source": "/about-us", "destination": "/about", "permanent": true },
-    { "source": "/properties/single/:id", "destination": "/property/:id", "permanent": true }
+    { "source": "/properties/single/:id", "destination": "/property/:id", "permanent": true },
+    { "source": "/blog/exemple-article", "destination": "/blog", "permanent": true },
+    { "source": "/blog/riads-for-rent-in-azzouzia-marrakech", "destination": "/blog/location-riad-azzouzia-marrakech-guide-local", "permanent": true },
+    { "source": "/blog/proprietes-a-vendre-al-qods-agadir", "destination": "/blog/appartement-a-vendre-al-qods-agadir", "permanent": true },
+    { "source": "/blog/creer-sci-maroc-guide-complet", "destination": "/blog/societe-civile-immobiliere-maroc", "permanent": true }
   ]
 }

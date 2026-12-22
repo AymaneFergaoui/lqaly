@@ -7,6 +7,7 @@ import HeroSection from '../components/home/HeroSection';
 import StatsSection from '../components/home/StatsSection';
 import AIIntelligenceSection from '../components/home/AIIntelligenceSection';
 import CuratedListingsSection from '../components/home/CuratedListingsSection';
+import ToolsAndGuidesSection from '../components/home/ToolsAndGuidesSection';
 import ProcessSection from '../components/home/ProcessSection';
 import TrustSignalsSection from '../components/home/TrustSignalsSection';
 import TestimonialsSection from '../components/home/TestimonialsSection';
@@ -14,9 +15,9 @@ import CTASection from '../components/home/CTASection';
 
 const HomePage: React.FC = () => {
   useSEO({
-    title: 'Trouvez des Appartements et Villas au Maroc',
-    description: 'Lqaly vous aide à trouver des appartements et des villas à Casablanca, Rabat, Marrakech et Tanger.',
-    url: 'https://lqaly.com',
+    title: 'Immobilier au Maroc : Annonces, Prix au m², Simulateurs & Guides',
+    description: 'Trouvez des appartements et villas à vendre ou à louer au Maroc (Casablanca, Rabat, Marrakech, Agadir, Tanger). Estimez vos frais de notaire, crédit et TPI avec nos outils gratuits.',
+    url: 'https://www.lqaly.com',
   });
 
   return (
@@ -53,6 +54,9 @@ const HomePage: React.FC = () => {
 
       {/* Curated Listings Section */}
       <CuratedListingsSection />
+
+      {/* Interactive Tools & Editorial Guides Section */}
+      <ToolsAndGuidesSection />
 
       {/* The Path to Your New Beginning Section */}
       <ProcessSection />

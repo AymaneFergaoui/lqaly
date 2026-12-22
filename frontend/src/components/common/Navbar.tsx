@@ -6,6 +6,8 @@ import { useAuth } from '../../contexts/AuthContext';
 const navLinks = [
   { path: '/', label: 'Accueil' },
   { path: '/properties', label: 'Propriétés' },
+  { path: '/outils', label: 'Simulateurs' },
+  { path: '/blog', label: 'Blog' },
   { path: '/about', label: 'À propos' },
   { path: '/contact', label: 'Contact' },
 ];

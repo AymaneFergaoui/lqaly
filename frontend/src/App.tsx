@@ -29,6 +29,7 @@ const Sitemap = lazy(() => import('./pages/Sitemap'));
 const BlogPage = lazy(() => import('./pages/BlogPage'));
 const BlogDetailsPage = lazy(() => import('./pages/BlogDetailsPage'));
 const CareersPage = lazy(() => import('./pages/CareersPage'));
+const ToolsPage = lazy(() => import('./pages/ToolsPage'));
 
 function NotFoundPage() {
   return (
@@ -82,6 +83,7 @@ function AnimatedRoutes() {
           <Route path="/sitemap" element={<PageTransition><Sitemap /></PageTransition>} />
           <Route path="/blog" element={<PageTransition><BlogPage /></PageTransition>} />
           <Route path="/blog/:slug" element={<PageTransition><BlogDetailsPage /></PageTransition>} />
+          <Route path="/outils" element={<PageTransition><ToolsPage /></PageTransition>} />
           <Route path="/careers" element={<PageTransition><CareersPage /></PageTransition>} />
           <Route path="*" element={<NotFoundPage />} />
         </Routes>

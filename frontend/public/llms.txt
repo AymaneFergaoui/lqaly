@@ -1,40 +1,28 @@
-# Lqaly — AI-Powered Real Estate Platform
+# Lqaly — Plateforme Immobilière au Maroc
 
-> Lqaly helps users find residential and commercial properties across India using GPT-4 powered search, live market scraping from 99acres, MagicBricks, and Housing.com, and location trend analysis.
+> Lqaly aide les acheteurs, locataires et investisseurs à trouver des appartements, villas, maisons et riads au Maroc, et publie des guides pratiques sur les quartiers et la réglementation immobilière marocaine.
 
-## What Lqaly Is
+## À propos de Lqaly
 
-Lqaly is an AI-powered real estate platform serving homebuyers, sellers, and renters across India. Users search for flats, villas, apartments, and houses using natural language; the platform scrapes live listings from major Indian property portals and ranks results using GPT-4.1.
+Basée à Casablanca, Lqaly met en relation les propriétaires, agences et particuliers à travers les principales villes du Maroc (Casablanca, Rabat, Marrakech, Agadir, Tanger, Bouskoura, Salé et Oujda).
 
-## Core Features
+## Services Principaux
 
-- **AI Property Search**: Natural language search powered by GPT-4.1. Firecrawl scrapes live listings from 99acres, MagicBricks, and Housing.com in real time.
-- **Location Trend Analysis**: AI-generated market insights for Indian cities — price trends, demand signals, investment outlook.
-- **Property Listing Management**: Verified sellers can list and manage properties directly on the platform.
-- **Appointment Booking**: Users can schedule property viewings through the platform.
-- **Admin Dashboard**: Full property lifecycle management with analytics.
+- **Annonces Immobilières** : Consultation et filtrage d'appartements, villas, maisons, duplex et riads à vendre ou à louer au Maroc.
+- **Guides Locaux & Conseils** : Dossiers détaillés par quartier (prix au m², cadre de vie, démarches juridiques, SCI, contrat de bail).
+- **Publication d'Annonces** : Espace dédié aux propriétaires et professionnels pour déposer et gérer leurs biens.
+- **Prise de Rendez-vous** : Demande de visite directement depuis chaque fiche propriété.
 
-## Cities Covered
+## Villes Couvertes
 
-Mumbai, Delhi NCR, Bangalore, Ahmedabad, Pune, Hyderabad, Chennai
+Casablanca, Rabat, Marrakech, Agadir, Tanger, Bouskoura, Salé, Mohammedia, Oujda
 
-## Property Types
+## Liens Utiles
 
-Apartments (1BHK, 2BHK, 3BHK, 4BHK+), Villas, Independent Houses, Commercial Spaces, Plots
-
-## Technology
-
-- Frontend: React 18 + TypeScript + Vite (hosted on Vercel)
-- Backend: Node.js + Express + MongoDB (hosted on Render)
-- AI: GPT-4.1 via GitHub Models API (user-supplied key)
-- Scraping: Firecrawl (user-supplied key, real-time scraping)
-- Auth: JWT + httpOnly refresh tokens, email verification
-
-## Links
-
-- Website: https://lqaly.vercel.app
-- Properties: https://lqaly.vercel.app/properties
-- AI Hub: https://lqaly.vercel.app/ai-hub
-- About: https://lqaly.vercel.app/about
-- Contact: https://lqaly.vercel.app/contact
-- Source code: https://github.com/AAYUSH412/Real-Estate-Website
+- Site web : https://www.lqaly.com
+- Annonces : https://www.lqaly.com/properties
+- Simulateurs (Notaire, Crédit, TPI) : https://www.lqaly.com/outils
+- Blog & Guides : https://www.lqaly.com/blog
+- À propos : https://www.lqaly.com/about
+- Contact : https://www.lqaly.com/contact
+- Plan du site XML : https://www.lqaly.com/sitemap.xml

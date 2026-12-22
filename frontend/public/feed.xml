@@ -2,10 +2,129 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Lqaly Immobilier Blog</title>
-    <link>https://lqaly.com</link>
-    <description>Guide et tendances de l'immobilier au Maroc</description>
-    <language>fr</language>
-    <lastBuildDate>Fri, 16 Oct 2026 12:05:18 GMT</lastBuildDate>
-    <atom:link href="https://lqaly.com/feed.xml" rel="self" type="application/rss+xml" />
+    <link>https://www.lqaly.com</link>
+    <description>Guides, conseils et tendances du marché immobilier au Maroc</description>
+    <language>fr-MA</language>
+    <lastBuildDate>Tue, 22 Dec 2026 14:36:27 GMT</lastBuildDate>
+    <atom:link href="https://www.lqaly.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title><![CDATA[Daam Sakane Maroc : Conditions, Montants et Démarches Complètes]]></title>
+      <link>https://www.lqaly.com/blog/daam-sakane-maroc-conditions-montants-guide</link>
+      <description><![CDATA[Tout savoir sur le programme d'aide directe au logement Daam Sakane au Maroc : montants (100 000 DH et 70 000 DH), critères d'éligibilité, MRE, frais de notaire plafonnés et étapes.]]></description>
+      <pubDate>Tue, 22 Dec 2026 14:00:00 GMT</pubDate>
+      <guid>https://www.lqaly.com/blog/daam-sakane-maroc-conditions-montants-guide</guid>
+    </item>
+    <item>
+      <title><![CDATA[Frais de Notaire au Maroc : Calcul, Barème et Exemples Chiffrés]]></title>
+      <link>https://www.lqaly.com/blog/frais-de-notaire-maroc-calcul-bareme-guide</link>
+      <description><![CDATA[Comment calculer les frais de notaire au Maroc ? Détail des droits d'enregistrement (4 % / 5 %), conservation foncière ANCFCC, honoraires, TVA, crédit immobilier et exemples en MAD.]]></description>
+      <pubDate>Mon, 21 Dec 2026 14:00:00 GMT</pubDate>
+      <guid>https://www.lqaly.com/blog/frais-de-notaire-maroc-calcul-bareme-guide</guid>
+    </item>
+    <item>
+      <title><![CDATA[Loi 67-12 au Maroc : Contrat de Bail, Caution, Préavis et Droits]]></title>
+      <link>https://www.lqaly.com/blog/loi-67-12-contrat-bail-location-maroc-guide</link>
+      <description><![CDATA[Guide pratique de la loi 67-12 régissant la location longue durée au Maroc : bail écrit légalisé, plafond de caution (2 mois), hausse de loyer (8 % tous les 3 ans) et résiliation.]]></description>
+      <pubDate>Sun, 20 Dec 2026 14:00:00 GMT</pubDate>
+      <guid>https://www.lqaly.com/blog/loi-67-12-contrat-bail-location-maroc-guide</guid>
+    </item>
+    <item>
+      <title><![CDATA[Acheter un Bien Immobilier au Maroc (MRE & Étrangers) : Guide Complet]]></title>
+      <link>https://www.lqaly.com/blog/acheter-immobilier-maroc-mre-etranger-guide</link>
+      <description><![CDATA[Comment acheter un appartement ou une villa au Maroc en tant que MRE ou étranger ? Compte en dirhams convertibles, titre foncier, procuration Wakala, crédit et rapatriement.]]></description>
+      <pubDate>Sat, 19 Dec 2026 14:00:00 GMT</pubDate>
+      <guid>https://www.lqaly.com/blog/acheter-immobilier-maroc-mre-etranger-guide</guid>
+    </item>
+    <item>
+      <title><![CDATA[SCI au Maroc : Guide Complet pour Investir Sereinement]]></title>
+      <link>https://www.lqaly.com/blog/societe-civile-immobiliere-maroc</link>
+      <description><![CDATA[Tout savoir sur la Société Civile Immobilière au Maroc : création, avantages fiscaux, transmission de patrimoine. Guide expert pour investisseurs et propriétaires.]]></description>
+      <pubDate>Fri, 09 Oct 2026 05:20:55 GMT</pubDate>
+      <guid>https://www.lqaly.com/blog/societe-civile-immobiliere-maroc</guid>
+    </item>
+    <item>
+      <title><![CDATA[Appartements à vendre à Al Qods Agadir : Prix & Guide]]></title>
+      <link>https://www.lqaly.com/blog/appartement-a-vendre-al-qods-agadir</link>
+      <description><![CDATA[Trouvez votre appartement à vendre à Al Qods Agadir : F2, F3, F4 neufs ou en revente. Prix du marché, conseils d'achat et quartier décrypté sur Lqaly.]]></description>
+      <pubDate>Thu, 08 Oct 2026 18:41:00 GMT</pubDate>
+      <guid>https://www.lqaly.com/blog/appartement-a-vendre-al-qods-agadir</guid>
+    </item>
+    <item>
+      <title><![CDATA[Appartements à Vendre à Aourir Agadir : Guide Complet]]></title>
+      <link>https://www.lqaly.com/blog/appartement-a-vendre-aourir-agadir</link>
+      <description><![CDATA[Achetez un appartement à Aourir près d'Agadir : prix, quartiers, conseils et opportunités d'investissement dans ce village côtier prisé du Souss.]]></description>
+      <pubDate>Thu, 08 Oct 2026 18:38:46 GMT</pubDate>
+      <guid>https://www.lqaly.com/blog/appartement-a-vendre-aourir-agadir</guid>
+    </item>
+    <item>
+      <title><![CDATA[Location Maison Tamraght Agadir : Guide Complet]]></title>
+      <link>https://www.lqaly.com/blog/location-maison-tamraght-agadir</link>
+      <description><![CDATA[Trouvez votre maison à louer à Tamraght, Agadir. Prix, quartiers, conseils pratiques et astuces pour une location saisonnière ou longue durée réussie.]]></description>
+      <pubDate>Thu, 08 Oct 2026 16:19:56 GMT</pubDate>
+      <guid>https://www.lqaly.com/blog/location-maison-tamraght-agadir</guid>
+    </item>
+    <item>
+      <title><![CDATA[Location à Sala Al Jadida : Guide Complet et Conseils]]></title>
+      <link>https://www.lqaly.com/blog/location-appartement-sala-al-jadida</link>
+      <description><![CDATA[Cherchez un bien à louer à Sala Al Jadida ? Découvrez les quartiers, les prix du marché et nos conseils pratiques pour réussir votre location au Maroc.]]></description>
+      <pubDate>Thu, 08 Oct 2026 16:17:36 GMT</pubDate>
+      <guid>https://www.lqaly.com/blog/location-appartement-sala-al-jadida</guid>
+    </item>
+    <item>
+      <title><![CDATA[Location Riad Azzouzia Marrakech : Guide Local]]></title>
+      <link>https://www.lqaly.com/blog/location-riad-azzouzia-marrakech-guide-local</link>
+      <description><![CDATA[Louez un riad à Azzouzia, Marrakech : charme résidentiel, jardins, piscines et parking hors médina. Tout ce qu'il faut savoir avant de louer.]]></description>
+      <pubDate>Wed, 07 Oct 2026 18:42:28 GMT</pubDate>
+      <guid>https://www.lqaly.com/blog/location-riad-azzouzia-marrakech-guide-local</guid>
+    </item>
+    <item>
+      <title><![CDATA[Appartement à vendre Avenue des FAR Agadir : Guide]]></title>
+      <link>https://www.lqaly.com/blog/appartement-a-vendre-avenue-des-far-agadir</link>
+      <description><![CDATA[Envie d'acheter un appartement avenue des FAR à Agadir ? Découvrez les prix, types de biens, critères essentiels et conseils d'experts pour réussir votre achat.]]></description>
+      <pubDate>Wed, 07 Oct 2026 18:40:19 GMT</pubDate>
+      <guid>https://www.lqaly.com/blog/appartement-a-vendre-avenue-des-far-agadir</guid>
+    </item>
+    <item>
+      <title><![CDATA[Location Appartement Talborjt Agadir : Guide & Prix]]></title>
+      <link>https://www.lqaly.com/blog/location-appartement-talborjt-agadir</link>
+      <description><![CDATA[Trouvez votre appartement à louer à Talborjt, Agadir. Prix du marché, conseils pratiques et guide du quartier pour réussir votre location en 2024.]]></description>
+      <pubDate>Wed, 07 Oct 2026 17:08:43 GMT</pubDate>
+      <guid>https://www.lqaly.com/blog/location-appartement-talborjt-agadir</guid>
+    </item>
+    <item>
+      <title><![CDATA[Location de Villas à Labissa, Bouskoura : Le Guide du Locataire]]></title>
+      <link>https://www.lqaly.com/blog/villas-for-rent-in-labissa-bouskoura-renter-s-guide</link>
+      <description><![CDATA[Guide complet pour louer une villa à Labissa, Bouskoura : cadre de vie haut de gamme, résidences fermées, prix du marché et conseils pour votre bail.]]></description>
+      <pubDate>Tue, 06 Oct 2026 05:36:56 GMT</pubDate>
+      <guid>https://www.lqaly.com/blog/villas-for-rent-in-labissa-bouskoura-renter-s-guide</guid>
+    </item>
+    <item>
+      <title><![CDATA[Location de Triplex à Chrifia, Marrakech : Guide et Tarifs]]></title>
+      <link>https://www.lqaly.com/blog/triplexes-for-rent-in-chrifia-marrakech</link>
+      <description><![CDATA[Découvrez les opportunités de location de triplex à Chrifia, Marrakech. Guide des prix, caractéristiques et avantages de ce quartier résidentiel calme.]]></description>
+      <pubDate>Tue, 06 Oct 2026 05:35:03 GMT</pubDate>
+      <guid>https://www.lqaly.com/blog/triplexes-for-rent-in-chrifia-marrakech</guid>
+    </item>
+    <item>
+      <title><![CDATA[Location de Villas à Kada Houcine, Oujda : Guide Pratique]]></title>
+      <link>https://www.lqaly.com/blog/villas-for-rent-in-kada-houcine-oujda</link>
+      <description><![CDATA[Trouvez une villa à louer à Kada Houcine, Oujda. Explorez ce quartier résidentiel calme, idéal pour les familles, et nos conseils pour choisir votre bien.]]></description>
+      <pubDate>Mon, 05 Oct 2026 13:23:33 GMT</pubDate>
+      <guid>https://www.lqaly.com/blog/villas-for-rent-in-kada-houcine-oujda</guid>
+    </item>
+    <item>
+      <title><![CDATA[Location d'Appartements à Laâyoune : Le Guide Local Complet]]></title>
+      <link>https://www.lqaly.com/blog/apartments-for-rent-in-laayoune-local-guide</link>
+      <description><![CDATA[Guide complet pour louer un appartement à Laâyoune : découvrez les meilleurs quartiers, l'état du marché locatif et nos conseils pour réussir votre installation.]]></description>
+      <pubDate>Thu, 01 Oct 2026 17:51:17 GMT</pubDate>
+      <guid>https://www.lqaly.com/blog/apartments-for-rent-in-laayoune-local-guide</guid>
+    </item>
+    <item>
+      <title><![CDATA[Location d'Appartements à Adrar, Agadir : Guide et Conseils]]></title>
+      <link>https://www.lqaly.com/blog/apartments-for-rent-in-adrar-agadir</link>
+      <description><![CDATA[Découvrez notre guide complet sur la location d'appartements à Adrar, Agadir : cadre de vie moderne, loyers attractifs et conseils pour choisir votre logement.]]></description>
+      <pubDate>Thu, 01 Oct 2026 17:49:35 GMT</pubDate>
+      <guid>https://www.lqaly.com/blog/apartments-for-rent-in-adrar-agadir</guid>
+    </item>
   </channel>
 </rss>
